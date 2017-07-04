@@ -2,7 +2,7 @@ Collection of different Activity logs.
 
 Single activity logs Documented JSON.
 
-Cards : {
+    Cards : {
       activityEventId: '6c84fb90-12c4-11e1-840d-7b25c5ee771a',
       community: {
         domain: 'Engineering.programmers.bangalore',
