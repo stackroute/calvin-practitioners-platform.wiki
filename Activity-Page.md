@@ -39,7 +39,6 @@ Cards : {
           {
             link: 'https://imasters.com/wp-content/uploads/sites/24/2016/09/9_computer-programmer.jpg',
             title: 'How to use activity cards in activity page?',
-
           },
           {
             link: 'http://dzone.com/howto-be-a-fullstackprogrammer.jpg',
