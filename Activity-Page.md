@@ -1,4 +1,12 @@
-Collection of different Activity logs. 
+Collection of different Activity cards.
+
+FrontEnd 
+
+
+
+
+
+
 
 Single activity logs **Documented JSON**.
 
