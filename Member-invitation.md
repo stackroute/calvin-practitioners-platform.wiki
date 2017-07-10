@@ -8,7 +8,7 @@
 
     Choose team members to invite. Click the invite box to browse a list, or begin typing a name to narrow your search.
 
-    If you're sending more than one invitation, click Add another. You can also send invites in bulk by choosing Invite many people at once or by connecting your Google Contacts.
+    If you're sending more than one invitation, click Add another. You can also send invites in bulk by choosing Invite many people at once or by **connecting your Google Contacts**.
 
     To send the invitation, press Enter or click Invite.
 
